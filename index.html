@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: sans-serif; text-align: center; background: #fdfdfd; padding: 50px; }
+        .card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); display: inline-block; }
+        textarea { width: 90%; margin: 10px 0; border-radius: 5px; }
+        button { background: #28a745; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>🚌 Rate Your Ride</h2>
+        <input type="number" id="rating" placeholder="Rating (1-5)" min="1" max="5"><br>
+        <textarea id="comment" placeholder="Any suggestions?"></textarea><br>
+        <button onclick="submit()">Submit Feedback</button>
+        <p id="msg"></p>
+    </div>
+    <script>
+        function submit() {
+            document.getElementById('msg').innerHTML = "Thank you for your feedback! ✅";
+        }
+    </script>
+</body>
+</html>
